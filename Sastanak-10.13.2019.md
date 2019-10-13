@@ -10,9 +10,10 @@
 3. Da definisemo zadatke za sledecu nedelju.
 * Aleksandar ce biti zaduzen za dodavanje zadataka koje se rade u toku nedelje.
 * Na zadacima u trello treba iskomentarisati njihov progres.
-** 4. Koristiti slack za komunikaciju i definisanje svih pravila i odluka.\"software" channel. **
+**4. Koristiti slack za komunikaciju i definisanje svih pravila i odluka.\"software" channel.**
 * Sporazumevanje ce se vrsiti preko slack-a 
 * Sve timske odluke ce se definisati u softwer channal-u.
+* Mnogo bolja komunikacija izmedju clanova LUMEN (pogotovo Aleksandra, Nikole i Vladimira)
 5. Definisati format izvestaja. 
 * Izvestaji ce se formirati na osnovu komentara procesa u trello-u, detaljnija analiza svega sto je radjeno taj dan, kao i vremenske odredice za prelazak na sledeci task.
 
